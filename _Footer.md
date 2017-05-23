@@ -1,1 +1,1 @@
-copright @Badal Singh
+copyright @Badal Singh
