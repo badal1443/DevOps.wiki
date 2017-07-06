@@ -25,19 +25,26 @@ To add your new project to this repo, you can simply copy your project into firs
 ###Committing the added files for the first time.   
 Now comes the part where you have to specify some initial user configurations, not much just 2 crucial information git is looking for. You can do this well in advance by editing the config file or you can easily do it during the first commit.  
 
-`git commit -m "committing"
+`git commit -m "committing"`  
 
-*** Please tell me who you are.   
+### It will echo a message something like following block of information. It will not allow you to commit the changes until you provide the user's name and email address. 
+>*** Please tell me who you are.   
+>
+>Run   
+>
+>  git config --global user.email "you@example.com"   
+>  git config --global user.name "Your Name"   
+>
+>to set your account's default identity.     
+>Omit --global to set the identity only in this repository.    
+>
+>fatal: unable to auto-detect email address (got 'badal@Learning_Linux.(none)')
 
-Run   
+### To provide user's config info(user's name and email address) use following commands.   
+`git config --global user.email "you@example.com"`
+`git config --global user.name "Badal"`
 
-  git config --global user.email "you@example.com"   
-  git config --global user.name "Your Name"   
 
-to set your account's default identity.     
-Omit --global to set the identity only in this repository.    
-
-fatal: unable to auto-detect email address (got 'badal@Learning_Linux.(none)')`
 
 
 
