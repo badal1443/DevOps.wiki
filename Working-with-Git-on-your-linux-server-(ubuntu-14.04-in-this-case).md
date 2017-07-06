@@ -41,10 +41,11 @@ Now comes the part where you have to specify some initial user configurations, n
 >fatal: unable to auto-detect email address (got 'badal@Learning_Linux.(none)')
 
 ### To provide user's config info(user's name and email address) use following commands.   
-`git config --global user.email "you@example.com"`
+`git config --global user.email "you@example.com"`   
 `git config --global user.name "Badal"`
 
-
+### You can now finally commit the changes in Git repo on your linux server. Use the following command.   
+`sudo git commit * -m "First commit to my ubuntu machine's repo"`
 
 
 
