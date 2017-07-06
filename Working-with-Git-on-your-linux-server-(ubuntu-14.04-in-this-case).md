@@ -19,7 +19,7 @@ Go to your linux terminal and create an empty directory with name similar to **f
 ## Add Files and folders to your new repo:   
 To add your new project to this repo, you can simply copy your project into firstRepo.git directory which is your repository name. Once you added you project folder/files to your repository folder, you can use git commands to commit these files, the process is depicted as followings.   
 `cp <project_folder> <path to git repo>` .   
-`cd firstRepo.git`
+`cd firstRepo.git`  
 `git add .` :adds all the files in git repo
 
 
