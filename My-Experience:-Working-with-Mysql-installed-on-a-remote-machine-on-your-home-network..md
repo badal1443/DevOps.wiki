@@ -23,7 +23,8 @@ I have a MySql server installed on 1 of my Ubuntu machine, I am trying to access
     /Users/badalsingh/Workspace/Projects/PHP/myProject/connectMySql.php on line 6                             
     Connection failed: Connection refused
 ### Diagnosis:
-To better understand the problem, I tried to login to mysql server from the localhost as I am logging from a remote machines. I am getting almost the same error as shown above.
+To better understand the problem, I tried to login to mysql server from the localhost as I am logging from a remote machines. I am getting almost the same error as shown above.   
+
     badal@192.168.1.10:~$ mysql -u badal -h 192.168.1.10 -p
     Enter password: 
     ERROR 2003 (HY000): Can't connect to MySQL server on '192.168.1.10' (111)
