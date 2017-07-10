@@ -35,4 +35,4 @@ The line `bind-address		= 127.0.0.1` had to be commented out, by putting hash sy
 Once the file is exited, we need to restart the mysql on ubuntu machine by using the command.    
 `sudo service mysql restart`
 
-#I need to attach screenshots and more info to complete this wiki
+_# I need to attach screenshots and more info to complete this wiki. To be Continued...._
