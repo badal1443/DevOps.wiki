@@ -31,3 +31,8 @@ To better understand the problem, I tried to login to mysql server from the loca
 ### The Fix:   
 To fix the problem, I had to edit the config file present on my ubuntu machine as follows `/etc/mysql/my.cnf`.   
 The line `bind-address		= 127.0.0.1` had to be commented out, by putting hash symbol in front of it.
+
+Once the file is exited, we need to restart the mysql on ubuntu machine by using the command.    
+`sudo service mysql restart`
+
+#I need to attach screenshots and more info to complete this wiki
